@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MicroCRA — EU Cyber Resilience Act starter kit for micro software, app and device makers</title>
-<meta name="description" content="Free EU Cyber Resilience Act (Regulation (EU) 2024/2847) scope checker, a €149 one-off CRA Starter Pack and a €19/month Article 14 Reporting Desk for micro software, mobile-app and connected-device makers. Templates and workflow only, not legal advice.">
+<title>MicroCRA — Free EU Cyber Resilience Act scope checker (12 questions, offline)</title>
+<meta name="description" content="Free, offline 12-question EU Cyber Resilience Act (Regulation (EU) 2024/2847) scope checker for indie software, app and device makers. Runs from disk, no sign-up, no tracking. Templates &amp; workflow only — not legal advice.">
 <style>
 :root{--ink:#111;--muted:#555;--line:#d6d6d6;--bg:#fff;--soft:#f4f4f2;--accent:#0b4fd6;--ok:#0a7a3d;--warn:#a35a00;--bad:#b3261e}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -93,15 +93,15 @@ footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="logo" href="/">Micro<span>CRA</span></a>
-  <nav aria-label="Main"><a href="#checker">Scope checker</a><a href="#offer">Pricing</a><a href="#deadlines">Deadlines</a><a href="#faq">FAQ</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/refund.html">Refund</a></nav>
+  <a class="logo" href="https://microcra.com/">Micro<span>CRA</span></a>
+  <nav aria-label="Main"><a href="#checker">Scope checker</a><a href="https://microcra.com/#offer">Pricing</a><a href="https://microcra.com/#deadlines">Deadlines</a><a href="https://microcra.com/#faq">FAQ</a><a href="https://microcra.com/terms.html">Terms</a><a href="https://microcra.com/privacy.html">Privacy</a><a href="https://microcra.com/refund.html">Refund</a></nav>
 </div></header>
 
 <main>
 <div class="hero"><div class="wrap">
   <h1>Is your app, software or device in scope of the EU Cyber Resilience Act?</h1>
   <p class="lead">If you sell software, a mobile app or a connected device to EU customers, you have had to report actively exploited vulnerabilities within 24 hours since <b>11 September 2026</b>, with no exemption for small companies. Check your scope in 3 minutes, free, right in your browser.</p>
-  <p><a class="btn" href="#checker">Start the free scope checker</a> &nbsp; <a class="btn ghost" href="#offer">See the €149 Starter Pack</a></p>
+  <p><a class="btn" href="#checker">Start the free scope checker</a> &nbsp; <a class="btn ghost" href="https://microcra.com/#offer">See the €149 Starter Pack</a></p>
   <div class="facts">
     <div class="fact"><b>11 Sep 2026</b>Article 14 reporting applies (Art. 71(2))</div>
     <div class="fact"><b>24h · 72h · 14d</b>Early warning, notification, final report (Art. 14)</div>
@@ -113,7 +113,7 @@ footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr
 
 <section id="checker"><div class="wrap">
   <h2>Free EU CRA scope checker (12 questions)</h2>
-  <p>Your answers stay in this browser tab. When you finish, we add one anonymous count of the result category (for example “in scope, default”) so we can see how many people use the checker. No cookies, no IP address stored, nothing that identifies you. Details: <a href="/privacy.html">Privacy</a>. At the end you can print or save a short summary as a PDF (black-and-white friendly).</p>
+  <p>Standalone offline version from the <a href="https://github.com/janphi13/microcra-checker">MicroCRA GitHub repository</a> (MIT licence). Your answers stay in this browser tab: nothing is sent anywhere, no cookies, no tracking. At the end you can print or save a short summary as a PDF (black-and-white friendly). Prefer the hosted version? <a href="https://microcra.com/#checker">microcra.com/#checker</a>.</p>
   <div class="progress" aria-hidden="true"><i id="bar"></i></div>
   <form id="craForm" novalidate>
     <fieldset class="q" data-q="market"><legend>1. Do you make your product available to users in the EU?</legend>
@@ -197,125 +197,35 @@ footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr
     <div class="disclaimer">Templates &amp; workflow only — not legal advice.<small>This summary is an automated reading of your answers against the published text of Regulation (EU) 2024/2847 (OJ L, 20.11.2024). Edge cases (e.g. tailor-made products, substantial modification, delegated and implementing acts) need individual review.</small></div>
     <div class="actions">
       <button type="button" class="btn" id="printBtn">Print / Save PDF summary</button>
-      <a class="btn ghost" href="#offer">Get the €149 Starter Pack</a>
+      <a class="btn ghost" href="https://microcra.com/#offer">Get the €149 Starter Pack</a>
     </div>
     <p class="print-only" style="font-size:9pt">MicroCRA is a brand of Lux Bellator LLC (Wyoming LLC, EIN 32-0697943) · Celima – La Manga, Polígono 28, Parcela 8, 29690 Casares (Málaga), Spain.</p>
   </div>
 </div></section>
 
-<section id="deadlines"><div class="wrap">
-  <h2>Article 14: the clock starts when you become aware</h2>
-  <p>Applies since 11 September 2026 to every in-scope product, including products already on the market before 11 December 2027 (Art. 69(3)). Notify through ENISA's Single Reporting Platform, to the CSIRT designated as coordinator, simultaneously accessible to ENISA (Art. 14(1), 14(7), Art. 16).</p>
-  <div class="timeline">
-    <div class="step"><b>24 hours</b>Early warning of an actively exploited vulnerability or severe incident (Art. 14(2)(a), 14(4)(a))</div>
-    <div class="step"><b>72 hours</b>Vulnerability or incident notification with general information and mitigations (Art. 14(2)(b), 14(4)(b))</div>
-    <div class="step"><b>14 days</b>Final report on a vulnerability, counted from when a corrective or mitigating measure is available (Art. 14(2)(c))</div>
-    <div class="step"><b>1 month</b>Final report on a severe incident, counted from the 72-hour incident notification (Art. 14(4)(c))</div>
-  </div>
-  <p class="note">You must also inform impacted users, and where appropriate all users (Art. 14(8)). Micro and small manufacturers are not subject to administrative fines for missing the 24-hour early-warning deadline (Art. 64(10)(a)) — the duty to report still applies.</p>
-</div></section>
-
-<section id="offer"><div class="wrap">
-  <h2>Pricing</h2>
-  <p>Built for solo developers, small app studios and small connected-device brands. No sales calls.</p>
-  <div class="plans">
-    <div class="plan"><h3>Scope checker</h3><div class="price">Free</div>
-      <ul><li>12-question scope and class check</li><li>Default / Class I / Class II / Critical reading</li><li>Printable black-and-white PDF summary</li></ul>
-      <a class="btn ghost" href="#checker">Run the checker</a></div>
-    <div class="plan main"><h3>CRA Starter Pack</h3><div class="price">€149 <small>one-off, excl. VAT</small></div>
-      <ul><li>security.txt (RFC 9116) + coordinated vulnerability disclosure policy</li><li>Article 14 templates: 24h early warning, 72h notification, 14-day / 1-month final report</li><li>SBOM quickstart: npm, Python, Flutter/Dart, Swift/iOS, Android/Gradle</li><li>Annex I checklist, support-period statement, technical documentation skeleton (Annex VII), EU declaration of conformity template (Annex V)</li><li>Updates until 11 Dec 2027</li></ul>
-      <!-- PADDLE_CHECKOUT_LINK: once Paddle approves, set data-paddle-checkout to the Paddle checkout/payment link
-           (e.g. https://pay.paddle.io/hsc_xxx or the hosted checkout URL for the €149 price) and, if using Paddle.js,
-           add the one-line Paddle.js include + Paddle.Initialize({ token: '...' }) in the comment below.
-           While data-paddle-checkout is empty, the button opens the pre-order notify fallback form instead. -->
-      <!-- PADDLE_JS_DROPIN: <script src="https://cdn.paddle.com/paddle/v2/paddle.js"><\/script> -->
-      <a class="btn" id="preorderBtn" href="#preorderNotify" data-paddle-checkout="">Pre-order the Starter Pack — €149</a>
-      <div class="preorder-fallback" id="preorderNotify">
-        <form class="waitlist" id="preorderForm" data-interest="starter-pack-preorder" novalidate>
-          <input type="email" name="email" placeholder="you@company.com" aria-label="Email for pre-order notification" autocomplete="email" required>
-          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn ghost" type="submit">Notify me when pre-orders open</button>
-        </form>
-        <p class="formmsg" id="preorderMsg" role="status"></p>
-      </div>
-      <p class="note">Pre-orders: delivered within 21 days of payment or refunded in full, automatically. 14-day refund on the licence. Secure checkout by Paddle, our Merchant of Record. See <a href="/refund.html">Refund policy</a> and <a href="/terms.html">Terms</a>. Prices exclude VAT; VAT is calculated at checkout.</p></div>
-    <div class="plan"><h3>Reporting Desk</h3><div class="price">€19 <small>/ month, excl. VAT</small></div>
-      <ul><li>Hosted security contact page + security.txt</li><li>24h / 72h / 14d / 1-month countdowns per case</li><li>Report drafts and audit log</li><li>Monthly SBOM check against public advisories</li></ul>
-      <form class="waitlist" id="waitlistForm" data-interest="reporting-desk" novalidate>
-        <input type="email" name="email" placeholder="you@company.com" aria-label="Email for the Reporting Desk waitlist" autocomplete="email" required>
-        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn ghost" type="submit">Join waitlist</button></form>
-      <p class="formmsg" id="wlMsg" role="status">We only use your email to tell you when the Reporting Desk launches. <a href="/privacy.html">Privacy</a></p></div>
-  </div>
-  <div class="disclaimer">Templates &amp; workflow only — not legal advice.<small>MicroCRA never submits notifications to ENISA or any CSIRT on your behalf. You review and file.</small></div>
-</div></section>
-
-<section id="faq"><div class="wrap">
-  <h2>FAQ</h2>
-  <details><summary>Does the CRA apply to non-EU companies?</summary><p>Yes. It applies to products made available on the EU market, wherever the manufacturer is based. A manufacturer with no main establishment in the EU reports to the CSIRT of the Member State determined by Art. 14(7) (authorised representative, importer, distributor, then most users).</p></details>
-  <details><summary>Is my web-only SaaS covered?</summary><p>Usually not by the CRA itself: cloud services such as SaaS fall under the NIS2 Directive (Recital 12). But a backend that your app or device needs to perform one of its functions is a remote data processing solution and is in scope together with that product (Art. 3(2)).</p></details>
-  <details><summary>What about open source?</summary><p>Free and open-source software that is not monetised by its manufacturer is not supplied in the course of a commercial activity (Recitals 15–18). Monetised open source is in scope. Open-source software stewards have a lighter regime (Art. 24).</p></details>
-  <details><summary>How long must I provide security updates?</summary><p>The support period must be at least five years, unless the product is expected to be used for less time (Art. 13).</p></details>
-  <details><summary>Is there anything lighter for micro and small companies?</summary><p>They may use a simplified technical documentation format to be specified by the Commission (Art. 33(5)), and they are not fined for missing the 24-hour early-warning deadline (Art. 64(10)(a)).</p></details>
+<section id="more"><div class="wrap">
+  <h2>What else is in this repository?</h2>
+  <ul>
+    <li><a href="templates/01-security-txt-and-vulnerability-policy.md"><code>security.txt</code> (RFC 9116) and a short coordinated vulnerability disclosure policy</a></li>
+    <li><a href="templates/02-article14-enisa-reporting-templates.md">Article 14 reporting templates and checklist (24h / 72h / 14-day / 1-month)</a></li>
+    <li><a href="templates/03-sbom-quickstart-guide.md">SBOM quickstart guide</a></li>
+    <li>Command-line version of this checker: <code>node cra-check.js</code> (see <a href="README.md">README</a>)</li>
+  </ul>
+  <p>Want the full pack? Paste-ready ENISA report templates, Annex I checklist, technical-file skeleton, EU declaration of conformity template and updates until Dec 2027: €149 one-off → <a href="https://microcra.com/#offer">microcra.com/#offer</a></p>
+  <div class="disclaimer">Templates &amp; workflow only — not legal advice.<small>MicroCRA gives you checklists, templates and deadline tools based on the published text of Regulation (EU) 2024/2847. It is not a law firm and does not file anything on your behalf.</small></div>
+  <p class="note">Licence: MIT — see <a href="LICENSE">LICENSE</a>. © 2026 Lux Bellator LLC (MicroCRA).</p>
 </div></section>
 </main>
 
 <footer><div class="wrap cols">
   <div><b>MicroCRA</b> is a brand of <b>Lux Bellator LLC</b> (Wyoming LLC, EIN 32-0697943)<br>Celima – La Manga, Polígono 28, Parcela 8, 29690 Casares (Málaga), Spain</div>
   <div><b>Templates &amp; workflow only — not legal advice.</b> Based on <a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">Regulation (EU) 2024/2847</a>. Not affiliated with the European Commission or ENISA.</div>
-  <div><nav class="legal" aria-label="Legal"><a href="/">Home</a><a href="/#offer">Pricing</a><a href="/terms.html">Terms of Service</a><a href="/privacy.html">Privacy Policy</a><a href="/refund.html">Refund Policy</a></nav>microcra.com · Contact: <a href="mailto:support@microcra.com">support@microcra.com</a><br>No tracking cookies, no third-party trackers on this page.</div>
+  <div><nav class="legal" aria-label="Legal"><a href="https://microcra.com/">Home</a><a href="https://microcra.com/#offer">Pricing</a><a href="https://microcra.com/terms.html">Terms of Service</a><a href="https://microcra.com/privacy.html">Privacy Policy</a><a href="https://microcra.com/refund.html">Refund Policy</a></nav>microcra.com · Contact: <a href="mailto:support@microcra.com">support@microcra.com</a><br>Open-source checker licensed under the <a href="LICENSE">MIT licence</a>. No tracking cookies, no third-party trackers on this page.</div>
 </div></footer>
-
+<script src="./checker-core.js"></script>
 <script>
 "use strict";
-var CLASS1_ROUTE="Self-assessment (module A) only if you fully apply harmonised standards, common specifications or an EU cybersecurity certification scheme (at least 'substantial'); otherwise third-party assessment: EU-type examination (module B + C) or full quality assurance (module H) (Art. 32(2)).";
-function evaluate(a){
-  var r={inScope:"unknown",verdict:"",category:null,tags:[],points:[],route:"",missing:[]};
-  var order=["market","commercial","type","connection","backend","oss","sector","critical","class2","class1","onmarket","size"];
-  order.forEach(function(k){ if(!a[k]) r.missing.push(k); });
-  if(a.sector && a.sector!=="none"){ r.inScope="no"; r.verdict="Likely OUT of CRA scope (sector exclusion)";
-    var m={medical:"Art. 2(2)(a)/(b): medical devices and IVDs (Regulations (EU) 2017/745 and 2017/746)",vehicle:"Art. 2(2)(c): vehicles under Regulation (EU) 2019/2144",aviation:"Art. 2(3): products certified under Regulation (EU) 2018/1139",marine:"Art. 2(4): marine equipment under Directive 2014/90/EU",defence:"Art. 2(7): national security, defence or classified-information products"};
-    r.points.push("Excluded by "+m[a.sector]+". Check that your sector rules really cover the product; components sold separately may still be in scope."); r.tags.push("Sector exclusion"); return r; }
-  if(a.market==="no"){ r.inScope="no"; r.verdict="Likely OUT of scope (not made available on the EU market)"; r.points.push("The CRA applies to products made available on the EU market (Art. 2(1)). If you ever sell to EU users, re-run this check."); return r; }
-  if(a.commercial==="no" || a.oss==="ossfree"){ r.inScope="no"; r.verdict="Likely OUT of scope (no commercial activity)";
-    r.points.push("Products that are not supplied in the course of a commercial activity, including free and open-source software that is not monetised by its manufacturer, are not 'made available on the market' (Recitals 15–18).");
-    r.points.push("Watch out: paid support above cost, a paid tier, ads, or requiring personal data for other purposes can make it commercial."); r.tags.push("Non-commercial"); return r; }
-  if(a.type==="website"){ r.inScope="no"; r.verdict="Likely OUT of scope (website only)"; r.points.push("Websites that do not support the functionality of a product with digital elements are not covered (Recital 12)."); return r; }
-  if(a.type==="saas" && a.backend!=="yes"){ r.inScope="no"; r.verdict="Likely OUT of CRA scope (pure SaaS) — check NIS2";
-    r.points.push("Cloud services such as SaaS are covered by the NIS2 Directive (EU) 2022/2555, not by the CRA, unless they are the remote data processing solution of a product (Recital 12, Art. 3(2)).");
-    r.points.push("If you also ship a mobile or desktop app, agent, plugin or device that needs this backend, re-run the check for that product."); r.tags.push("NIS2 instead"); return r; }
-  if(a.connection==="no"){ r.inScope="no"; r.verdict="Likely OUT of scope (no data connection)"; r.points.push("The CRA covers products whose intended or reasonably foreseeable use includes a direct or indirect logical or physical data connection to a device or network (Art. 2(1)). Almost all apps and connected devices meet this test."); return r; }
-  r.inScope = (a.market==="unsure") ? "likely" : "yes";
-  r.verdict = (r.inScope==="yes") ? "IN SCOPE of the EU Cyber Resilience Act" : "LIKELY IN SCOPE (confirm whether you supply EU users)";
-  if(a.critical==="yes"){ r.category="Critical (Annex IV)"; r.route="Third-party assessment. Until delegated acts require a European cybersecurity certificate (assurance level at least 'substantial'), the Class II procedures apply: module B + C or module H (Art. 8(1), Art. 32(3)-(4))."; }
-  else if(a.class2==="yes"){ r.category="Important — Class II (Annex III)"; r.route="Third-party assessment: EU-type examination (module B + C), full quality assurance (module H), or an EU cybersecurity certification scheme at least 'substantial' (Art. 32(3))."; }
-  else if(a.class1==="yes"){ r.category="Important — Class I (Annex III)"; r.route=CLASS1_ROUTE; }
-  else { r.category="Default (not listed in Annex III or IV)"; r.route="Self-assessment by internal control (module A, Annex VIII) is allowed (Art. 32(1)(a))."; }
-  r.tags.push(r.category);
-  if(a.backend==="yes" || a.type==="saas"){ r.points.push("Your backend/cloud that the product needs is a remote data processing solution and is in scope together with the product (Art. 3(1)–(2))."); r.tags.push("Backend in scope"); }
-  if(a.oss==="ossmonetised"){ r.points.push("Monetised open source counts as commercial activity (Recital 15)."); }
-  r.points.push("NOW (since 11 Sep 2026): report actively exploited vulnerabilities and severe incidents via the ENISA Single Reporting Platform — 24h early warning, 72h notification, 14-day (vulnerability) / 1-month (incident) final report (Art. 14, Art. 71(2)). Inform impacted users (Art. 14(8)).");
-  if(a.onmarket==="yes"){ r.points.push("Already on the market: Article 14 reporting applies to your existing products too (Art. 69(3)). The other requirements apply to products placed on the market before 11 Dec 2027 only if they are substantially modified after that date (Art. 69(2))."); r.tags.push("Reporting applies now"); }
-  else { r.points.push("Launching later: if you place it on the market from 11 Dec 2027, it must meet all Annex I requirements, carry CE marking and have technical documentation and an EU declaration of conformity."); }
-  r.points.push("BY 11 DEC 2027: Annex I Part I (security properties) and Part II (vulnerability handling: SBOM covering at least top-level dependencies, coordinated vulnerability disclosure policy, contact address, free security updates) + technical documentation (Annex VII) + EU declaration of conformity (Annex V) + support period of at least 5 years (Art. 13).");
-  if(a.size==="micro"){ r.points.push("Micro/small enterprise: you may use the Commission's simplified technical documentation format (Art. 33(5)), and you are not fined for missing the 24-hour early-warning deadline (Art. 64(10)(a)) — the obligation itself still applies."); r.tags.push("Micro/small relief"); }
-  return r;
-}
 var LABELS={market:"EU market",commercial:"Commercial activity",type:"Product type",connection:"Data connection",backend:"Own backend needed",oss:"Open source",sector:"Other EU regime",critical:"Annex IV critical",class2:"Annex III Class II",class1:"Annex III Class I",onmarket:"Already on market",size:"Company size"};
-function resultCategory(a,r){
-  if(r.inScope==="no"){
-    if(a.sector && a.sector!=="none") return "out_sector_exclusion";
-    if(a.market==="no") return "out_not_eu_market";
-    if(a.commercial==="no" || a.oss==="ossfree") return "out_non_commercial";
-    if(a.type==="website") return "out_website_only";
-    if(a.type==="saas" && a.backend!=="yes") return "out_pure_saas";
-    return "out_no_connection";
-  }
-  var c=r.category||"";
-  var k=c.indexOf("Critical")===0?"critical":c.indexOf("Important — Class II")===0?"class_ii":c.indexOf("Important — Class I")===0?"class_i":"default";
-  return (r.inScope==="likely"?"likely_in_scope_":"in_scope_")+k;
-}
-if(typeof module!=="undefined"){ module.exports={evaluate:evaluate,resultCategory:resultCategory}; }
 if(typeof document!=="undefined"){
   var form=document.getElementById("craForm");
   function answers(){ var a={}; Object.keys(LABELS).forEach(function(k){ var el=form.querySelector('input[name="'+k+'"]:checked'); a[k]=el?el.value:""; }); return a; }
@@ -338,61 +248,8 @@ if(typeof document!=="undefined"){
     document.getElementById("details").innerHTML=h;
     document.getElementById("genDate").textContent=new Date().toISOString().slice(0,10);
     var res=document.getElementById("result"); res.style.display="block"; res.scrollIntoView({behavior:"smooth"});
-    countCompletion(resultCategory(a,r));
   });
   document.getElementById("printBtn").addEventListener("click",function(){ window.print(); });
-
-  /* Cookie-free completion counter: sends only the result category, once per result per page view. */
-  var counted={};
-  function countCompletion(cat){
-    if(!cat || counted[cat]) return;
-    counted[cat]=1;
-    if(location.protocol==="file:" || typeof fetch!=="function") return; // local preview: nothing sent
-    try{
-      fetch("/api/count.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({resultCategory:cat}),credentials:"omit",cache:"no-store",keepalive:true}).catch(function(){});
-    }catch(e){}
-  }
-
-  /* Waitlist forms (Reporting Desk + pre-order notify). */
-  function wireForm(formId,msgId,interest){
-    var f=document.getElementById(formId), m=document.getElementById(msgId);
-    if(!f) return;
-    f.addEventListener("submit",function(e){
-      e.preventDefault();
-      var email=(f.querySelector('input[name="email"]').value||"").trim();
-      var hp=(f.querySelector('input[name="website"]')||{}).value||"";
-      m.className="formmsg";
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length>254){ m.className="formmsg err"; m.textContent="Please enter a valid email address."; return; }
-      if(location.protocol==="file:" || typeof fetch!=="function"){ m.textContent="Preview mode: the waitlist works once the site is online. Nothing was sent."; return; }
-      var btn=f.querySelector("button"); if(btn) btn.disabled=true;
-      m.textContent="Sending…";
-      fetch("/api/waitlist.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email,interest:interest,website:hp}),credentials:"omit",cache:"no-store"})
-        .then(function(r){ return r.json().then(function(j){ return {ok:r.ok&&j&&j.ok, status:r.status}; },function(){ return {ok:false,status:r.status}; }); })
-        .then(function(x){
-          if(x.ok){ m.className="formmsg ok"; m.textContent= interest==="starter-pack-preorder" ? "Thanks — we’ll email you when €149 pre-orders open." : "Thanks — you’re on the Reporting Desk waitlist. We’ll email you when it launches."; f.reset(); }
-          else if(x.status===429){ m.className="formmsg err"; m.textContent="Too many attempts. Please try again later."; }
-          else if(x.status===400){ m.className="formmsg err"; m.textContent="Please enter a valid email address."; }
-          else { m.className="formmsg err"; m.textContent="Sorry, that didn’t work. Please try again or email support@microcra.com."; }
-        })
-        .catch(function(){ m.className="formmsg err"; m.textContent="Sorry, that didn’t work. Please try again or email support@microcra.com."; })
-        .then(function(){ if(btn) btn.disabled=false; });
-    });
-  }
-  wireForm("waitlistForm","wlMsg","reporting-desk");
-  wireForm("preorderForm","preorderMsg","starter-pack-preorder");
-
-  /* Paddle checkout drop-in: active only when data-paddle-checkout is filled in. */
-  (function(){
-    var b=document.getElementById("preorderBtn"); if(!b) return;
-    var link=(b.getAttribute("data-paddle-checkout")||"").trim();
-    if(link){
-      b.href=link; b.className+=" paddle_button";
-      var fb=document.getElementById("preorderNotify"); if(fb) fb.style.display="none";
-      b.addEventListener("click",function(e){
-        if(window.Paddle && Paddle.Checkout && /^pri_/.test(link)){ e.preventDefault(); Paddle.Checkout.open({items:[{priceId:link,quantity:1}]}); }
-      });
-    }
-  })();
 }
 </script>
 </body>
